@@ -1,0 +1,70 @@
+.contador {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-sm);
+  padding: var(--espaco-sm) var(--espaco-md);
+  border: 2px solid var(--cor-morango);
+  border-radius: var(--raio);
+  background-color: var(--cor-baunilha);
+  transition:
+    border-color var(--transicao),
+    background-color var(--transicao);
+}
+
+.contador--ativo {
+  border-color: var(--cor-morango-forte);
+  background-color: var(--cor-morango);
+}
+
+.contador--esgotado {
+  border-color: #e4e4e4;
+  opacity: 0.55;
+}
+
+.contador__texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.contador__nome {
+  font-weight: 700;
+}
+
+.contador__detalhe {
+  font-size: 0.875rem;
+  color: var(--cor-texto-suave);
+}
+
+.contador__controles {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-sm);
+}
+
+.contador__botao {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--cor-morango-forte);
+  color: var(--cor-branco);
+  cursor: pointer;
+  transition: opacity var(--transicao);
+}
+
+.contador__botao:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.contador__quantidade {
+  min-width: 1.5rem;
+  font-family: var(--fonte-titulo);
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-align: center;
+}
