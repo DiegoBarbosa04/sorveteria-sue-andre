@@ -1,0 +1,121 @@
+.carrinho {
+  background-color: var(--cor-creme);
+}
+
+.carrinho__vazio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espaco-md);
+  padding: var(--espaco-xl) var(--espaco-md);
+  border-radius: var(--raio);
+  background-color: var(--cor-baunilha);
+  color: var(--cor-texto-suave);
+  text-align: center;
+}
+
+.carrinho__lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-md);
+}
+
+.carrinho__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-md);
+  padding: var(--espaco-md);
+  border-radius: var(--raio);
+  background-color: var(--cor-branco);
+  box-shadow: var(--sombra);
+}
+
+.carrinho__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-xs);
+}
+
+.carrinho__nome {
+  font-size: 1.125rem;
+}
+
+.carrinho__detalhe {
+  color: var(--cor-texto-suave);
+}
+
+.carrinho__rotulo {
+  font-weight: 700;
+  color: var(--cor-texto);
+}
+
+.carrinho__acoes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-md);
+}
+
+.carrinho__preco {
+  font-family: var(--fonte-titulo);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--cor-morango-forte);
+}
+
+.carrinho__remover {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2px solid var(--cor-erro);
+  border-radius: 50%;
+  background-color: transparent;
+  color: var(--cor-erro);
+  cursor: pointer;
+  transition:
+    background-color var(--transicao),
+    color var(--transicao);
+}
+
+.carrinho__remover:hover {
+  background-color: var(--cor-erro);
+  color: var(--cor-branco);
+}
+
+.carrinho__rodape {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-md);
+  margin-top: var(--espaco-lg);
+  padding-top: var(--espaco-lg);
+  border-top: 2px dashed var(--cor-morango-forte);
+}
+
+.carrinho__total {
+  font-size: 1.125rem;
+}
+
+.carrinho__total strong {
+  font-family: var(--fonte-titulo);
+  font-size: 1.75rem;
+  color: var(--cor-morango-forte);
+}
+
+@media (min-width: 768px) {
+  .carrinho__item {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .carrinho__acoes {
+    flex-shrink: 0;
+  }
+
+  .carrinho__rodape {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
