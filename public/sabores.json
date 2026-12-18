@@ -4,7 +4,7 @@
     "nome": "Chocolate Belga",
     "categoria": "Tradicionais",
     "descricao": "Chocolate 70% cacau, cremoso e intenso.",
-    "imagem": "img/chocolate.jpg",
+    "imagem": "https://images.unsplash.com/photo-1562790879-dfde82829db0?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "vegano": false,
     "zeroAcucar": false,
     "disponivel": true
@@ -14,7 +14,7 @@
     "nome": "Creme da Sue",
     "categoria": "Especiais",
     "descricao": "Receita da casa com baunilha e doce de leite.",
-    "imagem": "img/creme-sue.jpg",
+    "imagem": "https://images.unsplash.com/photo-1791736733293-262b7e256876?q=80&w=761&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "vegano": false,
     "zeroAcucar": false,
     "disponivel": true
@@ -24,7 +24,7 @@
     "nome": "Morango",
     "categoria": "Frutas",
     "descricao": "Morangos frescos batidos na hora.",
-    "imagem": "img/morango.jpg",
+    "imagem": "https://plus.unsplash.com/premium_photo-1670574528579-c7eec79d7b7c?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "vegano": true,
     "zeroAcucar": false,
     "disponivel": true
@@ -34,7 +34,7 @@
     "nome": "Açaí",
     "categoria": "Frutas",
     "descricao": "Açaí puro do Pará, sem xarope.",
-    "imagem": "img/acai.jpg",
+    "imagem": "https://images.unsplash.com/photo-1676515841519-7bb498597c73?q=80&w=1335&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "vegano": true,
     "zeroAcucar": true,
     "disponivel": true
@@ -44,7 +44,7 @@
     "nome": "Flocos",
     "categoria": "Tradicionais",
     "descricao": "Creme com raspas de chocolate.",
-    "imagem": "img/flocos.jpg",
+    "imagem": "https://images.unsplash.com/photo-1501118347049-aba774d9e0a0?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "vegano": false,
     "zeroAcucar": false,
     "disponivel": true
@@ -54,7 +54,7 @@
     "nome": "Cupuaçu",
     "categoria": "Frutas",
     "descricao": "Polpa de cupuaçu, azedinho e refrescante.",
-    "imagem": "img/cupuacu.jpg",
+    "imagem": "https://images.unsplash.com/photo-1623069797624-a5649361ff7f?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "vegano": true,
     "zeroAcucar": false,
     "disponivel": false
@@ -74,7 +74,7 @@
     "nome": "Limão Zero",
     "categoria": "Frutas",
     "descricao": "Sorbet de limão adoçado com stevia.",
-    "imagem": "img/limao.jpg",
+    "imagem": "https://images.unsplash.com/photo-1529688499411-262f191fe29e?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     "vegano": true,
     "zeroAcucar": true,
     "disponivel": true
