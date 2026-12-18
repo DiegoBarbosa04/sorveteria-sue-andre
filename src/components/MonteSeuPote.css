@@ -1,0 +1,52 @@
+.pote {
+  background-color: var(--cor-branco);
+}
+
+.pote__form {
+  display: grid;
+  gap: var(--espaco-lg);
+  align-items: start;
+}
+
+.pote__opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-lg);
+}
+
+.pote__grupo {
+  min-width: 0;
+  padding: 0;
+  border: none;
+}
+
+.pote__legenda {
+  margin-bottom: var(--espaco-md);
+  font-family: var(--fonte-titulo);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.pote__aviso {
+  min-height: 1.5em;
+  margin-bottom: var(--espaco-sm);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--cor-morango-forte);
+}
+
+.pote__lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--espaco-sm);
+}
+
+ul.pote__lista {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+@media (min-width: 768px) {
+  .pote__form {
+    grid-template-columns: 1fr 300px;
+  }
+}
