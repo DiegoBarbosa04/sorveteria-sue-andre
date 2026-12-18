@@ -5,9 +5,14 @@ import "./Header.css";
 function Header() {
   const [menuAberto, setMenuAberto] = useState(false);
 
+  function alternarMenu() {
+    setMenuAberto((aberto) => !aberto);
+  }
+
   function fecharMenu() {
     setMenuAberto(false);
   }
+
   return (
     <header className="header">
       <div className="container header__conteudo">
@@ -16,23 +21,20 @@ function Header() {
         </a>
 
         <nav aria-label="Menu principal">
-          {menuAberto ? (
-            <button
-              type="button"
-              className="header__botao-menu"
-              onClick={fecharMenu}
-            >
-              <X />
-            </button>
-          ) : (
-            <button
-              type="button"
-              className="header__botao-menu"
-              onClick={() => setMenuAberto(true)}
-            >
-              <Menu />
-            </button>
-          )}
+          <button
+            type="button"
+            className="header__botao-menu"
+            aria-label="Menu"
+            aria-expanded={menuAberto}
+            aria-controls="menu-principal"
+            onClick={alternarMenu}
+          >
+            {menuAberto ? (
+              <X aria-hidden="true" />
+            ) : (
+              <Menu aria-hidden="true" />
+            )}
+          </button>
 
           <ul
             id="menu-principal"
