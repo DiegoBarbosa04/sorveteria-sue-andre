@@ -8,13 +8,13 @@ import Footer from "./components/Footer";
 import { useSabores } from "./hooks/useSabores";
 
 function App() {
-  const { sabores } = useSabores();
+  const { sabores, carregando, erro } = useSabores();
   return (
     <>
       <Header />
       <main>
         <Hero sabores={sabores} />
-        <Catalogo />
+        <Catalogo sabores={sabores} carregando={carregando} erro={erro} />
         <MonteSeuPote />
         <Carrinho />
         <FormularioPedido />

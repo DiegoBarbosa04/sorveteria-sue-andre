@@ -1,0 +1,10 @@
+.catalogo__lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--espaco-lg);
+}
+
+.catalogo__erro {
+  color: var(--cor-erro);
+  font-weight: 700;
+}

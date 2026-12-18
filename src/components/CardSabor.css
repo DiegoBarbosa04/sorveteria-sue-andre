@@ -1,0 +1,53 @@
+.card-sabor {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--raio);
+  background-color: var(--cor-branco);
+  box-shadow: var(--sombra);
+  transition:
+    transform var(--transicao),
+    box-shadow var(--transicao);
+}
+
+.card-sabor:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-hover);
+}
+
+.card-sabor__imagem {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.card-sabor__conteudo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: var(--espaco-sm);
+  padding: var(--espaco-md);
+}
+
+.card-sabor__descricao {
+  color: var(--cor-texto-suave);
+}
+
+.card-sabor__selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco-xs);
+  margin-top: auto;
+  padding-top: var(--espaco-sm);
+}
+
+.card-sabor--esgotado .card-sabor__imagem {
+  filter: grayscale(1);
+  opacity: 0.6;
+}
+
+.card-sabor--esgotado:hover {
+  transform: none;
+  box-shadow: var(--sombra);
+}

@@ -1,0 +1,22 @@
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-xs);
+  padding: var(--espaco-xs) var(--espaco-sm);
+  border-radius: var(--raio-pilula);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--cor-texto);
+}
+
+.selo--vegano {
+  background-color: var(--cor-menta);
+}
+
+.selo--zero-acucar {
+  background-color: var(--cor-creme);
+}
+
+.selo--esgotado {
+  background-color: #e4e4e4;
+}
