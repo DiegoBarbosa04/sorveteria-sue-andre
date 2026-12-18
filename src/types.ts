@@ -46,3 +46,18 @@ export interface ItemCarrinho {
   coberturas: string[];
   total: number;
 }
+
+export interface DadosPedido {
+  nome: string;
+  telefone: string;
+  email: string;
+  endereco: string;
+}
+
+export type ErrosPedido = Partial<Record<keyof DadosPedido, string>>;
+
+export interface PedidoConfirmado {
+  nome: string;
+  itens: ItemCarrinho[];
+  total: number;
+}
