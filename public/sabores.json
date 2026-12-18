@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nome": "Chocolate Belga",
+    "categoria": "Tradicionais",
+    "descricao": "Chocolate 70% cacau, cremoso e intenso.",
+    "imagem": "img/chocolate.jpg",
+    "vegano": false,
+    "zeroAcucar": false,
+    "disponivel": true
+  },
+  {
+    "id": 2,
+    "nome": "Creme da Sue",
+    "categoria": "Especiais",
+    "descricao": "Receita da casa com baunilha e doce de leite.",
+    "imagem": "img/creme-sue.jpg",
+    "vegano": false,
+    "zeroAcucar": false,
+    "disponivel": true
+  },
+  {
+    "id": 3,
+    "nome": "Morango",
+    "categoria": "Frutas",
+    "descricao": "Morangos frescos batidos na hora.",
+    "imagem": "img/morango.jpg",
+    "vegano": true,
+    "zeroAcucar": false,
+    "disponivel": true
+  },
+  {
+    "id": 4,
+    "nome": "Açaí",
+    "categoria": "Frutas",
+    "descricao": "Açaí puro do Pará, sem xarope.",
+    "imagem": "img/acai.jpg",
+    "vegano": true,
+    "zeroAcucar": true,
+    "disponivel": true
+  },
+  {
+    "id": 5,
+    "nome": "Flocos",
+    "categoria": "Tradicionais",
+    "descricao": "Creme com raspas de chocolate.",
+    "imagem": "img/flocos.jpg",
+    "vegano": false,
+    "zeroAcucar": false,
+    "disponivel": true
+  },
+  {
+    "id": 6,
+    "nome": "Cupuaçu",
+    "categoria": "Frutas",
+    "descricao": "Polpa de cupuaçu, azedinho e refrescante.",
+    "imagem": "img/cupuacu.jpg",
+    "vegano": true,
+    "zeroAcucar": false,
+    "disponivel": false
+  },
+  {
+    "id": 7,
+    "nome": "Pistache",
+    "categoria": "Especiais",
+    "descricao": "Pistache torrado com toque de sal.",
+    "imagem": "img/pistache.jpg",
+    "vegano": false,
+    "zeroAcucar": false,
+    "disponivel": true
+  },
+  {
+    "id": 8,
+    "nome": "Limão Zero",
+    "categoria": "Frutas",
+    "descricao": "Sorbet de limão adoçado com stevia.",
+    "imagem": "img/limao.jpg",
+    "vegano": true,
+    "zeroAcucar": true,
+    "disponivel": true
+  }
+]
