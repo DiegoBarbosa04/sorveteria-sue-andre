@@ -10,7 +10,8 @@ import { useCarrinho } from "./hooks/useCarrinho";
 
 function App() {
   const { sabores, carregando, erro } = useSabores();
-  const { itens, total, adicionarItem, removerItem } = useCarrinho();
+  const { itens, total, adicionarItem, removerItem, limparCarrinho } =
+    useCarrinho();
 
   return (
     <>
@@ -20,7 +21,11 @@ function App() {
         <Catalogo sabores={sabores} carregando={carregando} erro={erro} />
         <MonteSeuPote sabores={sabores} onAdicionar={adicionarItem} />
         <Carrinho itens={itens} total={total} onRemover={removerItem} />
-        <FormularioPedido />
+        <FormularioPedido
+          itens={itens}
+          total={total}
+          onConfirmar={limparCarrinho}
+        />
       </main>
       <Footer />
     </>
