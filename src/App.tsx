@@ -6,17 +6,25 @@ import Carrinho from "./components/Carrinho";
 import FormularioPedido from "./components/FormularioPedido";
 import Footer from "./components/Footer";
 import { useSabores } from "./hooks/useSabores";
+import { useState } from "react";
+import type { ItemCarrinho } from "./types";
 
 function App() {
   const { sabores, carregando, erro } = useSabores();
+  const [carrinho, setCarrinho] = useState<ItemCarrinho[]>([]);
+
+  function adicionarAoCarrinho(item: ItemCarrinho) {
+    setCarrinho((itensAtuais) => [...itensAtuais, item]);
+  }
+
   return (
     <>
       <Header />
       <main>
         <Hero sabores={sabores} />
         <Catalogo sabores={sabores} carregando={carregando} erro={erro} />
-        <MonteSeuPote />
-        <Carrinho />
+        <MonteSeuPote sabores={sabores} onAdicionar={adicionarAoCarrinho} />
+        <Carrinho itens={carrinho} />
         <FormularioPedido />
       </main>
       <Footer />
