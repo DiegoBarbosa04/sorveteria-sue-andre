@@ -4,6 +4,12 @@
   gap: var(--espaco-lg);
 }
 
+.catalogo__resultado {
+  margin-bottom: var(--espaco-md);
+  color: var(--cor-morango-forte);
+  font-size: 0.9375rem;
+}
+
 .catalogo__erro {
   color: var(--cor-erro);
   font-weight: 700;

@@ -1,5 +1,8 @@
-import type { Sabor } from "../types";
+import { useState } from "react";
+import type { FiltroCategoria, Sabor } from "../types";
+import { filtrarSabores } from "../utils/filtrarSabores";
 import CardSabor from "./CardSabor";
+import Filtros from "./Filtros";
 import "./Catalogo.css";
 
 interface CatalogoProps {
@@ -8,7 +11,23 @@ interface CatalogoProps {
   erro: string | null;
 }
 
+function textoResultado(quantidade: number): string {
+  if (quantidade === 0) return "Nenhum sabor encontrado.";
+  if (quantidade === 1) return "1 sabor encontrado";
+  return `${quantidade} sabores encontrados`;
+}
+
 function Catalogo({ sabores, carregando, erro }: CatalogoProps) {
+  const [categoria, setCategoria] = useState<FiltroCategoria>("Todos");
+  const [busca, setBusca] = useState("");
+
+  const saboresFiltrados = filtrarSabores(sabores, categoria, busca);
+
+  function limparFiltros() {
+    setCategoria("Todos");
+    setBusca("");
+  }
+
   function renderizarConteudo() {
     if (carregando) {
       return <p role="status">Carregando sabores...</p>;
@@ -22,18 +41,37 @@ function Catalogo({ sabores, carregando, erro }: CatalogoProps) {
       );
     }
 
-    if (sabores.length === 0) {
-      return <p>Nenhum sabor encontrado.</p>;
-    }
-
     return (
-      <ul className="catalogo__lista">
-        {sabores.map((sabor) => (
-          <li key={sabor.id}>
-            <CardSabor sabor={sabor} />
-          </li>
-        ))}
-      </ul>
+      <>
+        <Filtros
+          categoriaAtiva={categoria}
+          busca={busca}
+          onCategoriaChange={setCategoria}
+          onBuscaChange={setBusca}
+        />
+
+        <p className="catalogo__resultado" role="status">
+          {textoResultado(saboresFiltrados.length)}
+        </p>
+
+        {saboresFiltrados.length === 0 ? (
+          <button
+            type="button"
+            className="botao botao--secundario"
+            onClick={limparFiltros}
+          >
+            Limpar filtros
+          </button>
+        ) : (
+          <ul className="catalogo__lista">
+            {saboresFiltrados.map((sabor) => (
+              <li key={sabor.id}>
+                <CardSabor sabor={sabor} />
+              </li>
+            ))}
+          </ul>
+        )}
+      </>
     );
   }
 
