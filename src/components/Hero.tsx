@@ -38,7 +38,7 @@ function Hero({ sabores }: HeroProps) {
             </p>
             <img
               className="hero__imagem"
-              src={`${saborDaSemana.imagem}`}
+              src={saborDaSemana.imagem}
               alt={`Sorvete de ${saborDaSemana.nome}`}
             />
             <div className="hero__destaque-texto">
