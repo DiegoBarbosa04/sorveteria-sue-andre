@@ -5,13 +5,15 @@ import MonteSeuPote from "./components/MonteSeuPote";
 import Carrinho from "./components/Carrinho";
 import FormularioPedido from "./components/FormularioPedido";
 import Footer from "./components/Footer";
+import { useSabores } from "./hooks/useSabores";
 
 function App() {
+  const { sabores } = useSabores();
   return (
     <>
       <Header />
       <main>
-        <Hero />
+        <Hero sabores={sabores} />
         <Catalogo />
         <MonteSeuPote />
         <Carrinho />
